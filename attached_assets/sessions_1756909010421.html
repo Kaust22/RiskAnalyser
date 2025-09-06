@@ -1,0 +1,351 @@
+{% extends "base.html" %}
+
+{% block title %}Counseling Sessions - Risk Predictor{% endblock %}
+
+{% block content %}
+<div class="sessions-container">
+    <!-- Sessions Header -->
+    <div class="sessions-header">
+        <div class="container">
+            <h1><i class="fas fa-comments"></i> Counseling Sessions & Support</h1>
+            <p>Access counseling resources, recorded sessions, and parental portal</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="sessions-grid">
+            <!-- Counseling Sessions -->
+            <div class="sessions-card">
+                <div class="card-header">
+                    <h2><i class="fas fa-video"></i> Pre-recorded Counseling Sessions</h2>
+                    <p>Professional counseling sessions for different risk scenarios</p>
+                </div>
+                
+                <div class="sessions-list">
+                    <div class="session-item">
+                        <div class="session-thumbnail">
+                            <i class="fas fa-play-circle"></i>
+                            <div class="session-duration">15:30</div>
+                        </div>
+                        <div class="session-info">
+                            <h3>Dealing with Low Attendance</h3>
+                            <p>Strategies to improve student attendance and engagement</p>
+                            <div class="session-meta">
+                                <span class="session-tag low-risk">Low Risk</span>
+                                <span class="session-views"><i class="fas fa-eye"></i> 1,234 views</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary">
+                            <i class="fas fa-play"></i>
+                            Watch
+                        </button>
+                    </div>
+                    
+                    <div class="session-item">
+                        <div class="session-thumbnail">
+                            <i class="fas fa-play-circle"></i>
+                            <div class="session-duration">22:45</div>
+                        </div>
+                        <div class="session-info">
+                            <h3>Academic Performance Support</h3>
+                            <p>Helping students improve their academic performance and study habits</p>
+                            <div class="session-meta">
+                                <span class="session-tag medium-risk">Medium Risk</span>
+                                <span class="session-views"><i class="fas fa-eye"></i> 856 views</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary">
+                            <i class="fas fa-play"></i>
+                            Watch
+                        </button>
+                    </div>
+                    
+                    <div class="session-item">
+                        <div class="session-thumbnail">
+                            <i class="fas fa-play-circle"></i>
+                            <div class="session-duration">18:20</div>
+                        </div>
+                        <div class="session-info">
+                            <h3>Crisis Intervention Techniques</h3>
+                            <p>Emergency support strategies for high-risk students</p>
+                            <div class="session-meta">
+                                <span class="session-tag high-risk">High Risk</span>
+                                <span class="session-views"><i class="fas fa-eye"></i> 432 views</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary">
+                            <i class="fas fa-play"></i>
+                            Watch
+                        </button>
+                    </div>
+                    
+                    <div class="session-item">
+                        <div class="session-thumbnail">
+                            <i class="fas fa-play-circle"></i>
+                            <div class="session-duration">25:10</div>
+                        </div>
+                        <div class="session-info">
+                            <h3>Family Engagement Strategies</h3>
+                            <p>Building strong relationships between families and schools</p>
+                            <div class="session-meta">
+                                <span class="session-tag general">General</span>
+                                <span class="session-views"><i class="fas fa-eye"></i> 978 views</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary">
+                            <i class="fas fa-play"></i>
+                            Watch
+                        </button>
+                    </div>
+                    
+                    <div class="session-item">
+                        <div class="session-thumbnail">
+                            <i class="fas fa-play-circle"></i>
+                            <div class="session-duration">12:55</div>
+                        </div>
+                        <div class="session-info">
+                            <h3>Mental Health Awareness</h3>
+                            <p>Recognizing and addressing mental health issues in students</p>
+                            <div class="session-meta">
+                                <span class="session-tag high-risk">High Risk</span>
+                                <span class="session-views"><i class="fas fa-eye"></i> 665 views</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary">
+                            <i class="fas fa-play"></i>
+                            Watch
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Parental Portal -->
+            <div class="sessions-card">
+                <div class="card-header">
+                    <h2><i class="fas fa-users"></i> Parental Portal</h2>
+                    <p>Resources and communication tools for parents and guardians</p>
+                </div>
+                
+                <div class="parental-content">
+                    <div class="portal-section">
+                        <div class="portal-icon">
+                            <i class="fas fa-bell"></i>
+                        </div>
+                        <div class="portal-info">
+                            <h3>Risk Alerts</h3>
+                            <p>Receive immediate notifications when your child's risk status changes</p>
+                            <button class="btn btn-secondary">
+                                <i class="fas fa-cog"></i>
+                                Configure Alerts
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="portal-section">
+                        <div class="portal-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <div class="portal-info">
+                            <h3>Progress Reports</h3>
+                            <p>View detailed progress reports and academic performance trends</p>
+                            <button class="btn btn-secondary">
+                                <i class="fas fa-eye"></i>
+                                View Reports
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="portal-section">
+                        <div class="portal-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <div class="portal-info">
+                            <h3>Schedule Meeting</h3>
+                            <p>Book appointments with counselors and teachers</p>
+                            <button class="btn btn-secondary">
+                                <i class="fas fa-calendar-plus"></i>
+                                Schedule Now
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="portal-section">
+                        <div class="portal-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="portal-info">
+                            <h3>Resources Library</h3>
+                            <p>Access guides, tips, and educational materials for parents</p>
+                            <button class="btn btn-secondary">
+                                <i class="fas fa-book-open"></i>
+                                Browse Library
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Actions -->
+            <div class="sessions-card">
+                <div class="card-header">
+                    <h2><i class="fas fa-bolt"></i> Quick Actions</h2>
+                    <p>Frequently used tools and shortcuts</p>
+                </div>
+                
+                <div class="quick-actions">
+                    <a href="{% url 'dashboard' %}" class="action-item">
+                        <div class="action-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="action-info">
+                            <h3>Risk Assessment</h3>
+                            <p>Analyze student risk factors</p>
+                        </div>
+                    </a>
+                    
+                    <div class="action-item" onclick="openEmergencyHelp()">
+                        <div class="action-icon emergency">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <div class="action-info">
+                            <h3>Emergency Support</h3>
+                            <p>Immediate crisis intervention</p>
+                        </div>
+                    </div>
+                    
+                    <div class="action-item" onclick="openResourceCenter()">
+                        <div class="action-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="action-info">
+                            <h3>Learning Resources</h3>
+                            <p>Educational support materials</p>
+                        </div>
+                    </div>
+                    
+                    <div class="action-item" onclick="openCommunityForum()">
+                        <div class="action-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <div class="action-info">
+                            <h3>Community Forum</h3>
+                            <p>Connect with other parents</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Live Chat Support -->
+            <div class="sessions-card">
+                <div class="card-header">
+                    <h2><i class="fas fa-headset"></i> Live Support</h2>
+                    <p>Get immediate help from our counseling team</p>
+                </div>
+                
+                <div class="live-support">
+                    <div class="support-status online">
+                        <div class="status-indicator"></div>
+                        <span>Counselors Available</span>
+                    </div>
+                    
+                    <div class="support-hours">
+                        <h4>Support Hours</h4>
+                        <ul>
+                            <li><strong>Monday - Friday:</strong> 8:00 AM - 8:00 PM</li>
+                            <li><strong>Saturday:</strong> 9:00 AM - 5:00 PM</li>
+                            <li><strong>Sunday:</strong> Emergency support only</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="support-actions">
+                        <button class="btn btn-success" onclick="startLiveChat()">
+                            <i class="fas fa-comments"></i>
+                            Start Live Chat
+                        </button>
+                        <button class="btn btn-info" onclick="requestCallback()">
+                            <i class="fas fa-phone"></i>
+                            Request Callback
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Emergency Modal -->
+<div class="modal" id="emergencyModal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2><i class="fas fa-exclamation-triangle"></i> Emergency Support</h2>
+            <span class="close" onclick="closeEmergencyModal()">&times;</span>
+        </div>
+        <div class="modal-body">
+            <p><strong>If this is a mental health emergency, please contact:</strong></p>
+            <div class="emergency-contacts">
+                <div class="emergency-contact">
+                    <i class="fas fa-phone"></i>
+                    <span>National Suicide Prevention Lifeline: 988</span>
+                </div>
+                <div class="emergency-contact">
+                    <i class="fas fa-phone"></i>
+                    <span>Crisis Text Line: Text HOME to 741741</span>
+                </div>
+                <div class="emergency-contact">
+                    <i class="fas fa-phone"></i>
+                    <span>Emergency Services: 911</span>
+                </div>
+            </div>
+            <p>For non-emergency counseling support, please use our live chat or schedule an appointment.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+function openEmergencyHelp() {
+    document.getElementById('emergencyModal').style.display = 'block';
+}
+
+function closeEmergencyModal() {
+    document.getElementById('emergencyModal').style.display = 'none';
+}
+
+function openResourceCenter() {
+    // Simulate opening resource center
+    alert('Resource Center would open here with educational materials and guides.');
+}
+
+function openCommunityForum() {
+    // Simulate opening community forum
+    alert('Community Forum would open here for parent discussions and support.');
+}
+
+function startLiveChat() {
+    // Simulate starting live chat
+    alert('Live chat with counselor would start here.');
+}
+
+function requestCallback() {
+    // Simulate callback request
+    alert('Callback request form would open here.');
+}
+
+// Close modal when clicking outside
+window.onclick = function(event) {
+    const modal = document.getElementById('emergencyModal');
+    if (event.target === modal) {
+        modal.style.display = 'none';
+    }
+}
+
+// Session video simulation
+document.querySelectorAll('.session-item .btn').forEach(button => {
+    button.addEventListener('click', function() {
+        const sessionTitle = this.closest('.session-item').querySelector('h3').textContent;
+        alert(`Video player would open here for: "${sessionTitle}"`);
+    });
+});
+</script>
+{% endblock %}

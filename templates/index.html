@@ -1,0 +1,297 @@
+{% extends "base.html" %}
+
+{% block title %}Risk Predictor - AI-Powered Student Success{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-background">
+        <div class="hero-particles"></div>
+    </div>
+    <div class="hero-container">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="gradient-text">AI-Powered</span><br>
+                Student Success Platform
+            </h1>
+            <p class="hero-subtitle">
+                Identify at-risk students early, provide personalized interventions, 
+                and ensure every student reaches their full potential with our 
+                cutting-edge dropout prediction system.
+            </p>
+            <div class="hero-buttons">
+                <a href="{% url 'dashboard' %}" class="btn btn-primary btn-large">
+                    <i class="fas fa-chart-line"></i>
+                    Start Analysis
+                </a>
+                <a href="#problem" class="btn btn-secondary btn-large">
+                    <i class="fas fa-info-circle"></i>
+                    Learn More
+                </a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-card">
+                <div class="card-header">
+                    <h3>Risk Assessment</h3>
+                </div>
+                <div class="card-content">
+                    <div class="risk-indicator">
+                        <div class="risk-circle risk-low">
+                            <span>2.3</span>
+                        </div>
+                        <p>Low Risk</p>
+                    </div>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-value">95%</span>
+                            <span class="stat-label">Attendance</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">8.5</span>
+                            <span class="stat-label">Performance</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Problem Statement Section -->
+<section id="problem" class="problem-section">
+    <div class="container">
+        <div class="section-header">
+            <h2>The Challenge We're Solving</h2>
+            <p>Student dropout is a critical issue affecting educational institutions worldwide</p>
+        </div>
+        
+        <div class="problem-grid">
+            <div class="problem-card">
+                <div class="problem-icon">
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+                <h3>Late Detection</h3>
+                <p>Students at risk are identified too late, often only after poor exam results when intervention becomes difficult.</p>
+            </div>
+            
+            <div class="problem-card">
+                <div class="problem-icon">
+                    <i class="fas fa-puzzle-piece"></i>
+                </div>
+                <h3>Fragmented Data</h3>
+                <p>Critical indicators are scattered across multiple systems - attendance, grades, fee records - making holistic assessment impossible.</p>
+            </div>
+            
+            <div class="problem-card">
+                <div class="problem-icon">
+                    <i class="fas fa-dollar-sign"></i>
+                </div>
+                <h3>Cost Barriers</h3>
+                <p>Commercial analytics platforms are expensive and beyond the reach of most educational institutions.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Solution Section -->
+<section class="solution-section">
+    <div class="container">
+        <div class="solution-content">
+            <div class="solution-text">
+                <h2>Our <span class="gradient-text">AI-Driven</span> Solution</h2>
+                <p>Risk Predictor consolidates multiple data sources, applies machine learning algorithms, and provides early warning systems to prevent student dropouts.</p>
+                
+                <div class="solution-features">
+                    <div class="feature-item">
+                        <i class="fas fa-brain"></i>
+                        <div>
+                            <h4>Smart Analytics</h4>
+                            <p>Advanced ML models analyze patterns in student behavior and performance</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <i class="fas fa-bell"></i>
+                        <div>
+                            <h4>Early Alerts</h4>
+                            <p>Real-time notifications to counselors and parents when intervention is needed</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <i class="fas fa-users"></i>
+                        <div>
+                            <h4>Counseling Support</h4>
+                            <p>AI-powered counseling recommendations and session management</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="solution-visual">
+                <div class="dashboard-preview">
+                    <div class="preview-header">
+                        <div class="preview-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <span>Risk Dashboard</span>
+                    </div>
+                    <div class="preview-content">
+                        <div class="preview-stats">
+                            <div class="preview-stat green">
+                                <span class="stat-number">67%</span>
+                                <span class="stat-label">Low Risk</span>
+                            </div>
+                            <div class="preview-stat yellow">
+                                <span class="stat-number">23%</span>
+                                <span class="stat-label">Medium Risk</span>
+                            </div>
+                            <div class="preview-stat red">
+                                <span class="stat-number">10%</span>
+                                <span class="stat-label">High Risk</span>
+                            </div>
+                        </div>
+                        <div class="preview-chart">
+                            <div class="chart-bars">
+                                <div class="chart-bar" style="height: 80%"></div>
+                                <div class="chart-bar" style="height: 60%"></div>
+                                <div class="chart-bar" style="height: 90%"></div>
+                                <div class="chart-bar" style="height: 40%"></div>
+                                <div class="chart-bar" style="height: 70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="features-section">
+    <div class="container">
+        <div class="section-header">
+            <h2>Comprehensive Student Success Platform</h2>
+            <p>Everything you need to identify, support, and retain at-risk students</p>
+        </div>
+        
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-upload"></i>
+                </div>
+                <h3>Easy Data Input</h3>
+                <p>Simple forms to input student data including attendance, grades, and behavioral indicators</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-chart-pie"></i>
+                </div>
+                <h3>Visual Analytics</h3>
+                <p>Beautiful charts and radial progress indicators showing risk levels and trends</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <h3>AI Chatbot</h3>
+                <p>24/7 AI-powered counseling support and guidance for students and educators</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-video"></i>
+                </div>
+                <h3>Counseling Sessions</h3>
+                <p>Access to recorded counseling sessions and resources for different risk scenarios</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h3>Responsive Design</h3>
+                <p>Access your dashboard from any device with our fully responsive web interface</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>Secure & Private</h3>
+                <p>Enterprise-grade security ensuring student data privacy and compliance</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+    <div class="container">
+        <div class="cta-content">
+            <h2>Ready to Transform Student Success?</h2>
+            <p>Join thousands of educators using AI to prevent dropouts and improve student outcomes</p>
+            <a href="{% url 'dashboard' %}" class="btn btn-primary btn-large">
+                <i class="fas fa-rocket"></i>
+                Get Started Now
+            </a>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script>
+// Hero animations
+document.addEventListener('DOMContentLoaded', function() {
+    // Animate hero elements
+    const heroTitle = document.querySelector('.hero-title');
+    const heroSubtitle = document.querySelector('.hero-subtitle');
+    const heroButtons = document.querySelector('.hero-buttons');
+    const heroCard = document.querySelector('.hero-card');
+    
+    // Add animation classes with delays
+    setTimeout(() => heroTitle.classList.add('animate-fadeInUp'), 300);
+    setTimeout(() => heroSubtitle.classList.add('animate-fadeInUp'), 600);
+    setTimeout(() => heroButtons.classList.add('animate-fadeInUp'), 900);
+    setTimeout(() => heroCard.classList.add('animate-fadeInRight'), 1200);
+    
+    // Create floating particles
+    createParticles();
+    
+    // Smooth scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+});
+
+function createParticles() {
+    const particlesContainer = document.querySelector('.hero-particles');
+    const particleCount = 50;
+    
+    for (let i = 0; i < particleCount; i++) {
+        const particle = document.createElement('div');
+        particle.className = 'particle';
+        particle.style.left = Math.random() * 100 + '%';
+        particle.style.top = Math.random() * 100 + '%';
+        particle.style.animationDelay = Math.random() * 20 + 's';
+        particle.style.animationDuration = (Math.random() * 10 + 10) + 's';
+        particlesContainer.appendChild(particle);
+    }
+}
+</script>
+{% endblock %}

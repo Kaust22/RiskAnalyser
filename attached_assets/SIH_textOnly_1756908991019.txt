@@ -1,0 +1,91 @@
+Problem statement:  AI-based drop-out prediction and counseling system
+
+Description: Attendance percentages live in one spreadsheet, test results in another, and fee-payment data in a third. No single view exists to signal that a learner is slipping in multiple areas simultaneously. Commercial analytics platforms promise predictive insights but demand funds and maintenance beyond the reach of public institutes. A simpler, transparent approach would merge existing spreadsheets,apply clear logic to colour-code risk,and notify mentors on a predictable schedule.Such a system must be easy to configure, require minimal training, and empower educators-not replace their judgment. By focusing on data fusion and timely alerts rather than complex algorithms, the institute can intervene early and reduce drop-out rates without fresh budget lines.This challenge epitomises the hackathon spirit: take what is already present, integrate it cleverly, and produce meaningful impact using machine learning.
+
+Expected SoIution: Participants are expected to build a consolidated digitaI dashboard that automatically ingests attendance,assessment scores, and other student related dala;applies clear, rule-based thresholds to identify at-risk students; highIights them in an intuitive visual format; and dispatches regular notifications to mentors and guardians, ensuring early,data-driven intervention achieved entirely through suitable machine learning approaches.
+
+
+Tech Stack: HTML, CSS, JS, python( and its required libraries(sklearn, numpy, matplot, seaborn) and Django)
+
+
+Explanation of Problem Statement:
+
+Problem:
+
+Students at risk of dropping out are identified too late (only after exams/marks).
+Their risk indicators are spread across different data sources (attendance, marks, fee records, etc.), making it difficult for mentors to see the full picture.
+Institutes can’t afford costly analytics platforms.
+
+2. Goal:
+
+Create a dashboard that merges multiple student data sources.
+Apply ML-based prediction + simple rule-based thresholds (e.g., attendance < 60%, score decline > 20%).
+Highlight at-risk students visually (color codes, alerts).
+Notify mentors/guardians early for timely intervention.
+Must be easy to use, low-cost, and transparent.
+
+
+
+Key Features Required
+
+1. Data Ingestion
+
+Collect student data from multiple sources (Excel/CSV, DB, APIs).
+Standardize/merge into a single view.
+
+2. Preprocessing + Feature Extraction
+
+Features: attendance %, test score trends, attempts, fee records, etc.
+Normalize/clean data.
+
+3. Prediction/Detection of At-Risk Students
+
+Rule-based logic (e.g., < 60% attendance = high risk).
+ML model (e.g., Logistic Regression / Random Forest) trained on historical data for dropout risk.
+
+4. Visualization Dashboard
+
+Color-coded risk categories (Green = Safe, Yellow = Medium, Red = High).
+Student-wise & class-wise reports.
+Trend graphs (scores, attendance).
+
+5. Alert & Notification System
+
+Automatic emails/WhatsApp/SMS to mentors/guardians.
+Regular weekly reports.
+
+6. Counseling Support
+
+Suggest reasons for risk (e.g., “Low attendance in core subject”).
+Allow mentors to add intervention notes.
+
+
+Roadmap/Flowchart:
+
+(this is a mvp( minimal viable product) so data is accessed live and not from database)
+Data is filled by the user.
+Our AI model reads and analyse it and then gives the risk score.
+Visualisation of risk is done by Radial progress chart and graphs.
+
+
+Pages:
+1. Home:
+This page contains the briefing of the problem and brief details of the site and.
+2. Sessions:
+It has a section for prerecorded counselling session and also Parental portal.
+3. Dashboard:
+Section to upload student data and another section for visualisation, it also contains a chatbot( it connects with chatgpt).
+4. Login/Sign up:
+It just redirects to login page different for teachers, parents, students. (But since, there is no database so it is not required to connect to backend.)
+
+
+
+
+
+
+
+
+
+
+
+
